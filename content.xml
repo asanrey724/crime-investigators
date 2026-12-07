@@ -1,0 +1,2062 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>educablue</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20261207010508ZK3L3V</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20261207010508SUMHW2</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.6</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Crime Investigators: Solving the Mystery</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Inglés</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Álvaro Sánchez Rey</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>en</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>educablue</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.6</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1796672523983</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScore</key>
+    <value>5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScoreEveryActivity</key>
+    <value>false</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>48d11847-7a7f-4f4f-87bb-d6cf1ee69f21</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>1. Welcome, detectives!</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Welcome, detectives!</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Welcome, detectives!</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>1. Welcome, detectives!</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>48d11847-7a7f-4f4f-87bb-d6cf1ee69f21</odePageId>
+      <odeBlockId>block-mxcgvhsj-y80fte8tg</odeBlockId>
+      <blockName>Welcome, detectives!</blockName>
+      <iconName>observe</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>48d11847-7a7f-4f4f-87bb-d6cf1ee69f21</odePageId>
+          <odeBlockId>block-mxcgvhsj-y80fte8tg</odeBlockId>
+          <odeIdeviceId>idevice-1796599364556-jm51f4h26</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Are you ready to solve a mystery?</strong></p>
+<p>Welcome to Crime Investigators: Solving the Mystery!</p>
+<p>A crime has been committed, and we need your help. You and your team will become detectives and investigate the case.</p>
+<p>During this project, you will:</p>
+<ul>
+<li>Examine clues and pieces of evidence.</li>
+<li>Identify and analyse possible suspects.</li>
+<li>Work together to develop hypotheses.</li>
+<li>Use English to describe events and explain your conclusions.</li>
+<li>Create a digital police report and present your investigation to the class.</li>
+</ul>
+<p><strong>Work as a team, think critically and follow the evidence.</strong></p>
+<p><em>Can you solve the mystery?</em></p>
+<p><strong>Your investigation starts now!</strong></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796599364556-jm51f4h26","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Are you ready to solve a mystery?</strong></p>\n<p>Welcome to Crime Investigators: Solving the Mystery!</p>\n<p>A crime has been committed, and we need your help. You and your team will become detectives and investigate the case.</p>\n<p>During this project, you will:</p>\n<ul>\n<li>Examine clues and pieces of evidence.</li>\n<li>Identify and analyse possible suspects.</li>\n<li>Work together to develop hypotheses.</li>\n<li>Use English to describe events and explain your conclusions.</li>\n<li>Create a digital police report and present your investigation to the class.</li>\n</ul>\n<p><strong>Work as a team, think critically and follow the evidence.</strong></p>\n<p><em>Can you solve the mystery?</em></p>\n<p><strong>Your investigation starts now!</strong></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxcgq7z6-ky2sa664y</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2. Your mission</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Your mission</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Your mission</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxcgq7z6-ky2sa664y</odePageId>
+      <odeBlockId>block-mxch77wm-n7w3xwc68</odeBlockId>
+      <blockName>Your mission</blockName>
+      <iconName>mi-other_admission</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxcgq7z6-ky2sa664y</odePageId>
+          <odeBlockId>block-mxch77wm-n7w3xwc68</odeBlockId>
+          <odeIdeviceId>idevice-1796599911601-90hnjwp8c</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>The case</strong><br />Something unexpected has happened at school: <strong>the school trophy has disappeared</strong>!</p>
+<p>The trophy was last seen after a school event. Several people were in the building that day, and there are different clues that may help us discover what happened.</p>
+<p>The school needs a team of detectives to investigate the case.</p>
+<p><strong>Your challenge</strong><br />You will work in teams of 3–4 students. Your mission is to:</p>
+<p>Examine the evidence and identify important information.<br />Analyse the possible suspects.<br />Discuss different hypotheses with your team.<br />Use the evidence to decide what most likely happened.<br />Prepare a digital police report in English.<br />Present your conclusions to the class and explain how you solved the case.<br /></p>
+<p><strong>Think like a detective!</strong><br />Remember:</p>
+<p>Look carefully at every clue.<br />Don't jump to conclusions.<br />Listen to your teammates.<br />Explain your ideas using evidence.<br />Use English as much as possible.<br /><em><strong>The most important question is: Who took the trophy, and what really happened?</strong></em></p>
+<p>Good luck, detectives!</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796599911601-90hnjwp8c","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>The case</strong><br />Something unexpected has happened at school: <strong>the school trophy has disappeared</strong>!</p>\n<p>The trophy was last seen after a school event. Several people were in the building that day, and there are different clues that may help us discover what happened.</p>\n<p>The school needs a team of detectives to investigate the case.</p>\n<p><strong>Your challenge</strong><br />You will work in teams of 3–4 students. Your mission is to:</p>\n<p>Examine the evidence and identify important information.<br />Analyse the possible suspects.<br />Discuss different hypotheses with your team.<br />Use the evidence to decide what most likely happened.<br />Prepare a digital police report in English.<br />Present your conclusions to the class and explain how you solved the case.<br /></p>\n<p><strong>Think like a detective!</strong><br />Remember:</p>\n<p>Look carefully at every clue.<br />Don't jump to conclusions.<br />Listen to your teammates.<br />Explain your ideas using evidence.<br />Use English as much as possible.<br /><em><strong>The most important question is: Who took the trophy, and what really happened?</strong></em></p>\n<p>Good luck, detectives!</p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxcgqcxr-6x6snkdvw</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>3. Digital safety</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Digital safety</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Digital safety</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxcgqcxr-6x6snkdvw</odePageId>
+      <odeBlockId>block-mxche4ja-h25o0s4sp</odeBlockId>
+      <blockName>Be a smart and responsible digital detective!</blockName>
+      <iconName>mi-eyeglasses</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxcgqcxr-6x6snkdvw</odePageId>
+          <odeBlockId>block-mxche4ja-h25o0s4sp</odeBlockId>
+          <odeIdeviceId>idevice-1796600233841-14xin36tk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>During this project, you will use the Internet and digital tools to investigate a fictional crime. Remember that being a good detective also means being a responsible digital citizen.</p>
+<p>Follow these rules:</p>
+<p><strong>1. Protect your personal information</strong></p>
+<ul>
+<li>Never share your home address, phone number or passwords online.</li>
+<li>Do not publish private information about yourself or other people.</li>
+<li>Use your school account responsibly.</li>
+</ul>
+<p><strong>2. Respect privacy and digital identity</strong></p>
+<ul>
+<li>Think before you share photos, videos or comments.</li>
+<li>Never publish images or personal information about classmates without their permission.</li>
+<li>Remember that what you share online can leave a digital footprint.<br /></li>
+</ul>
+<p><strong>3. Use reliable information</strong></p>
+<ul>
+<li>Check who has created the information and whether the source is trustworthy.</li>
+<li>Compare information from different websites.</li>
+<li>Do not believe or share everything you find online.</li>
+</ul>
+<p><strong>4. Respect copyright</strong></p>
+<ul>
+<li>Do not copy images, texts or videos without checking their licences.</li>
+<li>Use resources that allow reuse, such as Creative Commons materials.</li>
+<li>Always mention the author and the source of the resources you include in your work.</li>
+</ul>
+<p><strong>5. Be respectful and collaborate</strong></p>
+<ul>
+<li>Listen to other people's opinions.</li>
+<li>Use appropriate language when communicating online.</li>
+<li>Do not share offensive messages or content.</li>
+<li>Ask your teacher for help if you find something inappropriate or feel unsafe.</li>
+</ul>
+<p><strong>Before you publish your work...</strong><br />Ask yourself:</p>
+<ul>
+<li>Have I protected everyone's personal information?</li>
+<li>Have I checked my sources?</li>
+<li>Have I respected copyright?</li>
+<li>Have I treated other people respectfully?</li>
+</ul>
+<p><em><strong>A good detective protects the truth, respects others and uses technology responsibly!</strong></em></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796600233841-14xin36tk","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>During this project, you will use the Internet and digital tools to investigate a fictional crime. Remember that being a good detective also means being a responsible digital citizen.</p>\n<p>Follow these rules:</p>\n<p><strong>1. Protect your personal information</strong></p>\n<ul>\n<li>Never share your home address, phone number or passwords online.</li>\n<li>Do not publish private information about yourself or other people.</li>\n<li>Use your school account responsibly.</li>\n</ul>\n<p><strong>2. Respect privacy and digital identity</strong></p>\n<ul>\n<li>Think before you share photos, videos or comments.</li>\n<li>Never publish images or personal information about classmates without their permission.</li>\n<li>Remember that what you share online can leave a digital footprint.<br /></li>\n</ul>\n<p><strong>3. Use reliable information</strong></p>\n<ul>\n<li>Check who has created the information and whether the source is trustworthy.</li>\n<li>Compare information from different websites.</li>\n<li>Do not believe or share everything you find online.</li>\n</ul>\n<p><strong>4. Respect copyright</strong></p>\n<ul>\n<li>Do not copy images, texts or videos without checking their licences.</li>\n<li>Use resources that allow reuse, such as Creative Commons materials.</li>\n<li>Always mention the author and the source of the resources you include in your work.</li>\n</ul>\n<p><strong>5. Be respectful and collaborate</strong></p>\n<ul>\n<li>Listen to other people's opinions.</li>\n<li>Use appropriate language when communicating online.</li>\n<li>Do not share offensive messages or content.</li>\n<li>Ask your teacher for help if you find something inappropriate or feel unsafe.</li>\n</ul>\n<p><strong>Before you publish your work...</strong><br />Ask yourself:</p>\n<ul>\n<li>Have I protected everyone's personal information?</li>\n<li>Have I checked my sources?</li>\n<li>Have I respected copyright?</li>\n<li>Have I treated other people respectfully?</li>\n</ul>\n<p><em><strong>A good detective protects the truth, respects others and uses technology responsibly!</strong></em></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxcgqcxr-6x6snkdvw</odePageId>
+      <odeBlockId>block-mxchp2y3-xbtr54ybd</odeBlockId>
+      <blockName>True or False</blockName>
+      <iconName>mi-check_circle</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxcgqcxr-6x6snkdvw</odePageId>
+          <odeBlockId>block-mxchp2y3-xbtr54ybd</odeBlockId>
+          <odeIdeviceId>idevice-1796600745002-dgx7s4bs0</odeIdeviceId>
+          <odeIdeviceTypeName>trueorfalse</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-trueorfalse-container">
+  
+    <div class="game-evaluation-ids js-hidden" data-id="idevice-1796600745002-dgx7s4bs0" data-evaluationb="false" data-evaluationid=""></div>
+        <div class="TOFP-instructions"></div>
+        <div class="TOFP-MainContainer" data-instance="idevice-1796600745002-dgx7s4bs0" id="tofPMainContainer-idevice-1796600745002-dgx7s4bs0">
+            <div class="TOFP-GameContainer" id="tofPGameContainer-idevice-1796600745002-dgx7s4bs0">
+                <div class="TOFP-GameScoreBoard TOFP-EHidden">
+                    <div class="TOFP-TimeNumber">
+                        <strong><span class="sr-av">Time per question:</span></strong>
+                        <p id="tofPPTime-idevice-1796600745002-dgx7s4bs0" class="TOFP-PTime">00:00:</p>
+                    </div>
+                </div>
+                <div class="TOFP-MessgeDiv" id="tofPMessageDiv-idevice-1796600745002-dgx7s4bs0">
+                    <div class="TOFP-Message" id="tofPMessage-idevice-1796600745002-dgx7s4bs0"></div>
+                </div>
+                <div class="TOFP-StartGameDiv TOFP-EHidden" id="tofPStartGameDiv-idevice-1796600745002-dgx7s4bs0">
+                    <button  id="tofPStartGame-idevice-1796600745002-dgx7s4bs0" type="button" class="btn btn-primary">Click here to start</button>
+                </div>
+                <div class="TOFP-Multimedia " id="tofPMultimedia-idevice-1796600745002-dgx7s4bs0">
+                </div>
+                <div class="TOFP-CheckTestDiv TOFP-EHidden" id="tofPCheckTestDiv-idevice-1796600745002-dgx7s4bs0">
+                    <button id="tofPCheckTest-idevice-1796600745002-dgx7s4bs0" type="button" class="btn btn-primary">Check</button>
+                    <button id="tofRebootTest-idevice-1796600745002-dgx7s4bs0" type="button" class="btn btn-primary TOFP-EHidden">Try again!</button>
+                </div>
+        </div> 
+        </div>
+        <div class="Games-BottonContainer d-flex align-items-center justify-content-end mx-auto p-0 w-100"></div>
+        <div class="TOFP-After"></div>
+        <div class="questionsMedia" style="display:none"></div>
+</div>
+]]></htmlView>
+          <jsonProperties><![CDATA[{"id":"idevice-1796600745002-dgx7s4bs0","typeGame":"TrueOrFalse","eXeGameInstructions":"","eXeIdeviceTextAfter":"","msgs":{"msgStartGame":"Click here to start","msgTime":"Time per question","msgNoImage":"No picture question","msgScoreScorm":"The score can't be saved because this page is not part of a SCORM package.","msgEndGameScore":"Please start the game before saving your score.","msgOnlySaveScore":"You can only save the score once!","msgOnlySave":"You can only save once","msgYouScore":"Your score","msgAuthor":"Authorship","msgOnlySaveAuto":"Your score will be saved after each question. You can only play once.","msgSaveAuto":"Your score will be automatically saved after each question.","msgSeveralScore":"You can save the score as many times as you want","msgYouLastScore":"The last score saved is","msgActityComply":"You have already done this activity.","msgPlaySeveralTimes":"You can do this activity as many times as you want","msgUncompletedActivity":"Incomplete activity","msgSuccessfulActivity":"Activity: Passed. Score: %s","msgUnsuccessfulActivity":"Activity: Not passed. Score: %s","msgPassScore":"Minimum score needed to pass this activity: %s","msgTypeGame":"True or false","msgFeedback":"Feedback","msgSuggestion":"Suggestion","msgSolution":"Solution","msgQuestion":"Question","msgTrue":"True","msgFalse":"False","msgOk":"Correct","msgKO":"Incorrect","msgShow":"Show","msgHide":"Hide","msgCheck":"Check","msgReboot":"Try again!","msgScore":"Score","msgWeight":"Weight","msgNext":"Next","msgPrevious":"Previous","textButtonScorm":"Save score"},"questionsRandom":false,"percentageQuestions":100,"isTest":false,"time":0,"attemptsNumber":1,"questionsGame":[{"question":"<p>Checking the image licence and mentioning its author shows responsible digital behaviour?</p>","feedback":"<p>Always check licences and credit the original author.</p>","suggestion":"","solution":1}],"isScorm":0,"textButtonScorm":"Guardar la puntuación","repeatActivity":true,"weighted":100,"evaluation":false,"evaluationID":"","passScoreMode":"global","passScoreCustom":5,"showSlider":false,"ideviceId":"idevice-1796600745002-dgx7s4bs0"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxcgql7o-gj8h00x62</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>4. Resources for detectives</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Resources for detectives</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Resources for detectives</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxcgql7o-gj8h00x62</odePageId>
+      <odeBlockId>block-mxchrvux-n01qxa2pi</odeBlockId>
+      <blockName>Your investigation toolkit</blockName>
+      <iconName>mi-tooltip_2</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxcgql7o-gj8h00x62</odePageId>
+          <odeBlockId>block-mxchrvux-n01qxa2pi</odeBlockId>
+          <odeIdeviceId>idevice-1796600875782-lm5dknfpr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Every detective needs the right tools! Here you can find useful resources to help you complete your investigation and improve your English.</p>
+<p>Use these materials whenever you need help with vocabulary, grammar, writing or digital tools.</p>
+<p><strong>What can you find here?</strong></p>
+<ul>
+<li>Crime and Investigation Vocabulary: learn useful words and expressions related to crimes, suspects and evidence.</li>
+<li>Grammar: revise the Past Simple and Past Continuous.</li>
+<li>Writing a Crime Report: learn how to organise and write your police report.</li>
+<li>Investigating the Crime: useful ideas and strategies to analyse clues and develop hypotheses.</li>
+<li>Creating a Digital Presentation: get help with the design of your final report.</li>
+<li>Reliable Sources and Copyright: learn how to find and use information responsibly.</li>
+</ul>
+<p><strong title="">Your digital resource collection</strong><br /><a href="https://padlet.com/asanrey724/crime-investigators-learning-resources-s02643vell8ji4uklnlv" target="_blank" rel="noopener">Visit our Padlet</a> and explore the resources. You can return to it whenever you need help during the project.</p>
+<p><strong>Remember</strong>: use the resources independently, ask your teammates for help and consult your teacher when necessary.</p>
+<p>Good detectives know how to find and use information!</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796600875782-lm5dknfpr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Every detective needs the right tools! Here you can find useful resources to help you complete your investigation and improve your English.</p>\n<p>Use these materials whenever you need help with vocabulary, grammar, writing or digital tools.</p>\n<p><strong>What can you find here?</strong></p>\n<ul>\n<li>Crime and Investigation Vocabulary: learn useful words and expressions related to crimes, suspects and evidence.</li>\n<li>Grammar: revise the Past Simple and Past Continuous.</li>\n<li>Writing a Crime Report: learn how to organise and write your police report.</li>\n<li>Investigating the Crime: useful ideas and strategies to analyse clues and develop hypotheses.</li>\n<li>Creating a Digital Presentation: get help with the design of your final report.</li>\n<li>Reliable Sources and Copyright: learn how to find and use information responsibly.</li>\n</ul>\n<p><strong title=\"\">Your digital resource collection</strong><br /><a href=\"https://padlet.com/asanrey724/crime-investigators-learning-resources-s02643vell8ji4uklnlv\" target=\"_blank\" rel=\"noopener\">Visit our Padlet</a> and explore the resources. You can return to it whenever you need help during the project.</p>\n<p><strong>Remember</strong>: use the resources independently, ask your teammates for help and consult your teacher when necessary.</p>\n<p>Good detectives know how to find and use information!</p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxcgqqs1-ma9x76uo6</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>5. Investigating the case</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Investigating the case</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Investigating the case</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>5. Investigating the case</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxcgqqs1-ma9x76uo6</odePageId>
+      <odeBlockId>block-mxchwy9w-18vcs5bjf</odeBlockId>
+      <blockName>How will you solve the mystery?</blockName>
+      <iconName>mi-mystery</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxcgqqs1-ma9x76uo6</odePageId>
+          <odeBlockId>block-mxchwy9w-18vcs5bjf</odeBlockId>
+          <odeIdeviceId>idevice-1796601112195-l2mrowqn2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Investigating the case<br />How will you solve the mystery?<br />You will work in teams of 3–4 students. Each team will act as a police investigation unit. Your goal is to analyse the evidence, identify the most likely suspect and explain what happened.</p>
+<p>The project will take approximately six lessons.</p>
+<h6><strong>Stage 1 – The case</strong><br />Your first task: understand the mystery.</h6>
+<ul>
+<li>Read the case description carefully.</li>
+<li>Learn the key vocabulary about crime and investigation.</li>
+<li>Make sure everyone understands the challenge.</li>
+</ul>
+<h6>Stage 2 – Examine the evidence<br />Look for clues!</h6>
+<ul>
+<li>Read and analyse the evidence provided by your teacher.</li>
+<li>Identify important facts.</li>
+<li>Separate facts from assumptions.</li>
+<li>Discuss what each clue might mean.</li>
+</ul>
+<h6>Stage 3 – Analyse the suspects<br />Who could be responsible?</h6>
+<ul>
+<li>Examine the information about each suspect.</li>
+<li>Compare their possible motives and opportunities.</li>
+<li>Discuss different hypotheses.</li>
+<li>Use evidence to support your ideas.</li>
+</ul>
+<h6>Stage 4 – Write your police report<br />Organise your investigation.</h6>
+<p>Your report must include:</p>
+<ol>
+<li>What happened?</li>
+<li>Where did the crime take place?</li>
+<li>When did it happen?</li>
+<li>Who was affected?</li>
+<li>What evidence did you find?</li>
+<li>Who do you think is responsible? Why?</li>
+<li>What is happening now?</li>
+<li>Write in English and check your grammar, vocabulary and spelling.</li>
+</ol>
+<h6>Stage 5 – Create your digital presentation<br />Present your investigation professionally!</h6>
+<ul>
+<li>Use Google Slides to create your digital police report.</li>
+<li>Organise your information clearly.</li>
+<li>Include relevant images and visual resources.</li>
+<li>Explain your conclusions using evidence.</li>
+<li>Mention the sources of any images or information you use.</li>
+</ul>
+<h6>Stage 6 – Present your conclusions<br />The truth must come out!</h6>
+<ul>
+<li>Present your investigation to the class.</li>
+<li>Explain your hypothesis and the evidence supporting it.</li>
+<li>Listen to the other investigation teams.</li>
+<li>Reflect on your work and evaluate your learning.</li>
+</ul>
+<p><strong>Teamwork: everyone has a role!</strong></p>
+<p>Organise your team so that everybody contributes. You can distribute responsibilities such as:</p>
+<ul>
+<li>Investigation coordinator: organises the team's work.</li>
+<li>Evidence analyst: examines and records the clues.</li>
+<li>English editor: checks vocabulary, grammar and spelling.</li>
+<li>Presentation designer: helps organise the digital report.</li>
+</ul>
+<p>If your team has three members, some responsibilities can be shared.</p>
+<p><em><strong>Remember: a good investigation needs cooperation, critical thinking and evidence!</strong></em></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796601112195-l2mrowqn2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Investigating the case<br />How will you solve the mystery?<br />You will work in teams of 3–4 students. Each team will act as a police investigation unit. Your goal is to analyse the evidence, identify the most likely suspect and explain what happened.</p>\n<p>The project will take approximately six lessons.</p>\n<h6><strong>Stage 1 – The case</strong><br />Your first task: understand the mystery.</h6>\n<ul>\n<li>Read the case description carefully.</li>\n<li>Learn the key vocabulary about crime and investigation.</li>\n<li>Make sure everyone understands the challenge.</li>\n</ul>\n<h6>Stage 2 – Examine the evidence<br />Look for clues!</h6>\n<ul>\n<li>Read and analyse the evidence provided by your teacher.</li>\n<li>Identify important facts.</li>\n<li>Separate facts from assumptions.</li>\n<li>Discuss what each clue might mean.</li>\n</ul>\n<h6>Stage 3 – Analyse the suspects<br />Who could be responsible?</h6>\n<ul>\n<li>Examine the information about each suspect.</li>\n<li>Compare their possible motives and opportunities.</li>\n<li>Discuss different hypotheses.</li>\n<li>Use evidence to support your ideas.</li>\n</ul>\n<h6>Stage 4 – Write your police report<br />Organise your investigation.</h6>\n<p>Your report must include:</p>\n<ol>\n<li>What happened?</li>\n<li>Where did the crime take place?</li>\n<li>When did it happen?</li>\n<li>Who was affected?</li>\n<li>What evidence did you find?</li>\n<li>Who do you think is responsible? Why?</li>\n<li>What is happening now?</li>\n<li>Write in English and check your grammar, vocabulary and spelling.</li>\n</ol>\n<h6>Stage 5 – Create your digital presentation<br />Present your investigation professionally!</h6>\n<ul>\n<li>Use Google Slides to create your digital police report.</li>\n<li>Organise your information clearly.</li>\n<li>Include relevant images and visual resources.</li>\n<li>Explain your conclusions using evidence.</li>\n<li>Mention the sources of any images or information you use.</li>\n</ul>\n<h6>Stage 6 – Present your conclusions<br />The truth must come out!</h6>\n<ul>\n<li>Present your investigation to the class.</li>\n<li>Explain your hypothesis and the evidence supporting it.</li>\n<li>Listen to the other investigation teams.</li>\n<li>Reflect on your work and evaluate your learning.</li>\n</ul>\n<p><strong>Teamwork: everyone has a role!</strong></p>\n<p>Organise your team so that everybody contributes. You can distribute responsibilities such as:</p>\n<ul>\n<li>Investigation coordinator: organises the team's work.</li>\n<li>Evidence analyst: examines and records the clues.</li>\n<li>English editor: checks vocabulary, grammar and spelling.</li>\n<li>Presentation designer: helps organise the digital report.</li>\n</ul>\n<p>If your team has three members, some responsibilities can be shared.</p>\n<p><em><strong>Remember: a good investigation needs cooperation, critical thinking and evidence!</strong></em></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxcgqqs1-ma9x76uo6</odePageId>
+      <odeBlockId>block-mxci2rxj-rc512aj29</odeBlockId>
+      <blockName>Check your understanding!</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxcgqqs1-ma9x76uo6</odePageId>
+          <odeBlockId>block-mxci2rxj-rc512aj29</odeBlockId>
+          <odeIdeviceId>idevice-1796601383908-hjqkekfiv</odeIdeviceId>
+          <odeIdeviceTypeName>form</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-form-container">
+  <div class="game-evaluation-ids js-hidden" data-id="idevice-1796601383908-hjqkekfiv" data-evaluationb="false" data-evaluationid="922dc679-a7ac-433e-a983-56c5f0978573"></div>
+            <div id="frmMainContainer-idevice-1796601383908-hjqkekfiv" class="form-IDevice" data-id="idevice-1796601383908-hjqkekfiv">
+                <div class="form-Data js-hidden">{}</div>
+                
+                <div class="FRMP-GameScoreBoard" style="display:none;">
+                    <div>
+                        <strong><span class="sr-av">Time per question:</span></strong>
+                        <span id="frmPTime-idevice-1796601383908-hjqkekfiv">00:00</span>
+                    </div>
+                </div>
+                <div class="FRMP-StartGame" id="frmStartGameDiv-idevice-1796601383908-hjqkekfiv" style="display:none;">
+                      <button  id="frmStartGame-idevice-1796601383908-hjqkekfiv" type="button" class="btn btn-primary">Click here to start</button>
+                </div>
+                <div class="form-body" id="frmBody-idevice-1796601383908-hjqkekfiv" style="display:block;">
+                    <div class="FRMP-Questions">
+                        <div id="form-questions-idevice-1796601383908-hjqkekfiv" > </div>
+                        <div id="frmCover-idevice-1796601383908-hjqkekfiv" class="FRMP-Cover"> </div>
+                    </div>
+                    <div id="resultsContainer-idevice-1796601383908-hjqkekfiv" class="form-results-container inline">
+                        <div id="form-score-idevice-1796601383908-hjqkekfiv" class="score-text">Score.</div>
+                        <div id="form-result-test-idevice-1796601383908-hjqkekfiv" class="score-text phrase-score"></div>
+                    </div>
+                    <div class="form-buttons-container inline">
+                        <input id="form-button-check-idevice-1796601383908-hjqkekfiv" class="btn btn-primary" type="button" value="Check"
+                            data-id="idevice-1796601383908-hjqkekfiv" />
+                        <input id="form-button-reset-idevice-1796601383908-hjqkekfiv" type="button" value="Reset"
+                            data-id="idevice-1796601383908-hjqkekfiv" class="btn btn-primary"  style="display:none" />
+                        <input id="form-button-show-answers-idevice-1796601383908-hjqkekfiv" class="btn btn-primary" type="button" value="Show answers"
+                            data-id="idevice-1796601383908-hjqkekfiv" style="display: " />
+
+                    </div>
+                </div>
+                <div class="Games-BottonContainer d-flex align-items-center justify-content-end mx-auto p-0 w-100"></div>
+                
+            </div>
+            <div class="questionsMedia" style="display:none"></div>
+            
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796601383908-hjqkekfiv","evaluation":false,"evaluationID":"922dc679-a7ac-433e-a983-56c5f0978573","passScoreMode":"global","passScoreCustom":5,"repeatActivity":true,"isScorm":0,"textButtonScorm":"Guardar la puntuación","weighted":100,"msgs":{"msgScoreScorm":"The score can't be saved because this page is not part of a SCORM package.","msgYouScore":"You scores is","msgEndGameScore":"Please start the game before saving your score.","msgScore":"Score","msgWeight":"Weight","msgYouLastScore":"The last score saved is","msgOnlySaveScore":"You can only save the score once!","msgOnlySave":"You can only save once","msgOnlySaveAuto":"Your score will be saved after each question. You can only play once.","msgSaveAuto":"Your score will be automatically saved after each question.","msgSeveralScore":"You can save the score as many times as you want","msgPlaySeveralTimes":"You can do this activity as many times as you want","msgActityComply":"You have already done this activity.","msgUncompletedActivity":"Incomplete activity","msgSuccessfulActivity":"Activity: Passed. Score: %s","msgUnsuccessfulActivity":"Activity: Not passed. Score: %s","msgPassScore":"Minimum score needed to pass this activity: %s","msgTypeGame":"Form","msgStartGame":"Click here to start","msgTime":"Time per question","msgSaveScore":"Save score","msgResult":"Result","msgCheck":"Check","msgReset":"Reset","msgShowAnswers":"Show answers","msgTestResultPass":"Congratulations! You passed the test","msgTestResultNotPass":"Sorry. You failed the test","msgTrueFalseHelp":"Select whether the statement is true or false","msgDropdownHelp":"Choose the correct answer among the options proposed","msgFillHelp":"Fill in the blanks with the appropriate word","msgSingleSelectionHelp":"Multiple choice with only one correct answer","msgMultipleSelectionHelp":"Multiple choice with multiple corrects answers","msgPlayStart":"Click here to start","msgTrue":"True","msgFalse":"False","msgNext":"Next","msgPrevious":"Previous","msgSuggestion":"Suggestion","msgOk":"Correct","msgKO":"Incorrect","msgHide":"Hide"},"id":"idevice-1796601383908-hjqkekfiv","questionsRandom":false,"percentageQuestions":"100","time":"0","eXeFormInstructions":"","questionsData":[{"id":"1796601470740-K33MY","activityType":"selection","baseText":"<p>What should your team do before deciding who is responsible?</p>","feedbackRight":"Detectives must analyse the evidence before reaching a conclusion.","feedbackWrong":"Remember: conclusions must be based on evidence, not guesses.","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[[true,"Analyse the evidence and compare the suspects."],[false,"Choose a suspect randomly."],[false,"Prepare the final presentation immediately.\n"]],"answer":"1","capitalization":false,"strict":false,"order":0,"customScore":1,"time":0}],"addBtnAnswers":true,"eXeIdeviceTextAfter":"","showSlider":false}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxcgqy63-02fcl1cgi</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>6. Project timeline</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Project timeline</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Project timeline</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxcgqy63-02fcl1cgi</odePageId>
+      <odeBlockId>block-mxci6jqq-he29kq7n2</odeBlockId>
+      <blockName>Six lessons to solve the mystery!</blockName>
+      <iconName>mi-account_child_invert</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxcgqy63-02fcl1cgi</odePageId>
+          <odeBlockId>block-mxci6jqq-he29kq7n2</odeBlockId>
+          <odeIdeviceId>idevice-1796601559921-h2g52nuit</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Your investigation will take approximately six lessons of 55 minutes. Follow this timeline to organise your work and complete your final police report.</p>
+<h6>Lesson 1 – The case<br />Discover the mystery!</h6>
+<ul>
+<li>Read the case description.</li>
+<li>Learn key crime and investigation vocabulary.</li>
+<li>Form your investigation teams.</li>
+<li>Understand the challenge and organise responsibilities.</li>
+</ul>
+<h6>Lesson 2 – The evidence<br />Examine the clues!</h6>
+<ul>
+<li>Read the evidence carefully.</li>
+<li>Identify important facts.</li>
+<li>Separate facts from assumptions.</li>
+<li>Share your first ideas with your team.</li>
+</ul>
+<h6>Lesson 3 – Suspects and hypotheses<br />Who could be responsible?</h6>
+<ul>
+<li>Analyse the suspects.</li>
+<li>Compare their motives and opportunities.</li>
+<li>Discuss possible explanations.</li>
+<li>Develop a hypothesis supported by evidence.</li>
+</ul>
+<h6>Lesson 4 – Write the report<br />Organise your findings!</h6>
+<ul>
+<li>Write your police report in English.</li>
+<li>Describe the crime and the evidence.</li>
+<li>Explain your hypothesis and conclusions.</li>
+<li>Review your vocabulary, grammar and spelling.</li>
+</ul>
+<h6>Lesson 5 – Create the presentation<br />Prepare your final product!</h6>
+<ul>
+<li>Use Google Slides to create your digital police report.</li>
+<li>Organise the information clearly.</li>
+<li>Include relevant images and visual resources.</li>
+<li>Check sources and copyright.</li>
+</ul>
+<h6>Lesson 6 – Present and reflect<br />Share your investigation!</h6>
+<ul>
+<li>Present your conclusions to the class.</li>
+<li>Explain the evidence supporting your hypothesis.</li>
+<li>Listen to the other teams.</li>
+<li>Complete the self-assessment and peer-assessment activities.</li>
+</ul>
+<p><span style="font-size: 14pt;"><strong>Important!</strong></span></p>
+<ul>
+<li>Work cooperatively and respect the responsibilities assigned to each team member.</li>
+<li>Use the available class time effectively.</li>
+<li>Ask your teacher for help when necessary.</li>
+<li>Save your work regularly in your school Google account.</li>
+</ul>
+<p><em><strong>The best investigation is not the fastest one, but the one supported by the strongest evidence!</strong></em></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796601559921-h2g52nuit","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Your investigation will take approximately six lessons of 55 minutes. Follow this timeline to organise your work and complete your final police report.</p>\n<h6>Lesson 1 – The case<br />Discover the mystery!</h6>\n<ul>\n<li>Read the case description.</li>\n<li>Learn key crime and investigation vocabulary.</li>\n<li>Form your investigation teams.</li>\n<li>Understand the challenge and organise responsibilities.</li>\n</ul>\n<h6>Lesson 2 – The evidence<br />Examine the clues!</h6>\n<ul>\n<li>Read the evidence carefully.</li>\n<li>Identify important facts.</li>\n<li>Separate facts from assumptions.</li>\n<li>Share your first ideas with your team.</li>\n</ul>\n<h6>Lesson 3 – Suspects and hypotheses<br />Who could be responsible?</h6>\n<ul>\n<li>Analyse the suspects.</li>\n<li>Compare their motives and opportunities.</li>\n<li>Discuss possible explanations.</li>\n<li>Develop a hypothesis supported by evidence.</li>\n</ul>\n<h6>Lesson 4 – Write the report<br />Organise your findings!</h6>\n<ul>\n<li>Write your police report in English.</li>\n<li>Describe the crime and the evidence.</li>\n<li>Explain your hypothesis and conclusions.</li>\n<li>Review your vocabulary, grammar and spelling.</li>\n</ul>\n<h6>Lesson 5 – Create the presentation<br />Prepare your final product!</h6>\n<ul>\n<li>Use Google Slides to create your digital police report.</li>\n<li>Organise the information clearly.</li>\n<li>Include relevant images and visual resources.</li>\n<li>Check sources and copyright.</li>\n</ul>\n<h6>Lesson 6 – Present and reflect<br />Share your investigation!</h6>\n<ul>\n<li>Present your conclusions to the class.</li>\n<li>Explain the evidence supporting your hypothesis.</li>\n<li>Listen to the other teams.</li>\n<li>Complete the self-assessment and peer-assessment activities.</li>\n</ul>\n<p><span style=\"font-size: 14pt;\"><strong>Important!</strong></span></p>\n<ul>\n<li>Work cooperatively and respect the responsibilities assigned to each team member.</li>\n<li>Use the available class time effectively.</li>\n<li>Ask your teacher for help when necessary.</li>\n<li>Save your work regularly in your school Google account.</li>\n</ul>\n<p><em><strong>The best investigation is not the fastest one, but the one supported by the strongest evidence!</strong></em></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxcgr32w-7us3fniwv</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>7. The final report</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. The final report</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. The final report</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxcgr32w-7us3fniwv</odePageId>
+      <odeBlockId>block-mxdoh0y1-swf735bny</odeBlockId>
+      <blockName>Your investigation is almost complete!</blockName>
+      <iconName>mi-report</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxcgr32w-7us3fniwv</odePageId>
+          <odeBlockId>block-mxdoh0y1-swf735bny</odeBlockId>
+          <odeIdeviceId>idevice-1796672592646-w9pwftix2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>The final report<br />It's time to present your findings. Each team must create a digital police investigation report using Google Slides.</p>
+<p>Your presentation must explain what happened, describe the evidence and identify the person you believe is responsible.</p>
+<p>Remember: your conclusions must be supported by evidence!</p>
+<h6>What must your report include?<br />Your digital report must contain the following sections:</h6>
+<p>1. The crime</p>
+<ul>
+<li>What happened?</li>
+<li>What was stolen?</li>
+<li>Where did the incident take place?</li>
+<li>When did it happen?</li>
+</ul>
+<p>2. The people involved</p>
+<ul>
+<li>Who was affected?</li>
+<li>Who are the possible suspects?</li>
+<li>Include relevant information about each suspect.</li>
+</ul>
+<p>3. The evidence</p>
+<ul>
+<li>Present the most important clues.</li>
+<li>Explain what each piece of evidence tells you.</li>
+<li>Identify which clues are relevant to your investigation.</li>
+</ul>
+<p>4. Your hypothesis</p>
+<ul>
+<li>Who do you think is responsible?</li>
+<li>Why do you suspect this person?</li>
+<li>Explain how the evidence supports your hypothesis.</li>
+</ul>
+<p>5. The conclusion</p>
+<ul>
+<li>Explain what you think really happened.</li>
+<li>Describe how the case could be resolved.</li>
+<li>Mention what is happening now.</li>
+</ul>
+<h6><strong>Presentation requirements</strong><br />Your Google Slides presentation must:</h6>
+<ul>
+<li>Be written mainly in English.</li>
+<li>Include clear titles and well-organised information.</li>
+<li>Use appropriate crime and investigation vocabulary.</li>
+<li>Include relevant images or visual resources.</li>
+<li>Present your ideas clearly and logically.</li>
+<li>Acknowledge the sources and authors of any materials you use.</li>
+</ul>
+<p><strong>Working as a team</strong><br />Every member of the team must contribute to the final product.</p>
+<p>You should share responsibilities, help one another and make sure everyone understands the investigation.</p>
+<p>You will also present your findings orally to the class. Each team member should take part in the presentation.</p>
+<h6>Before submitting your report...<br />Check that:</h6>
+<ul style="list-style-type: circle;">
+<li> All the required sections are included.</li>
+<li> Your conclusions are supported by evidence.</li>
+<li> Your English is clear and understandable.</li>
+<li> Your presentation is organised and easy to follow.</li>
+<li> You have checked spelling and grammar.</li>
+<li> You have acknowledged your sources.</li>
+<li> Everyone in the team has contributed.</li>
+</ul>
+<p><em><strong>Your final challenge: convince the class that your team has solved the mystery!</strong></em></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796672592646-w9pwftix2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>The final report<br />It's time to present your findings. Each team must create a digital police investigation report using Google Slides.</p>\n<p>Your presentation must explain what happened, describe the evidence and identify the person you believe is responsible.</p>\n<p>Remember: your conclusions must be supported by evidence!</p>\n<h6>What must your report include?<br />Your digital report must contain the following sections:</h6>\n<p>1. The crime</p>\n<ul>\n<li>What happened?</li>\n<li>What was stolen?</li>\n<li>Where did the incident take place?</li>\n<li>When did it happen?</li>\n</ul>\n<p>2. The people involved</p>\n<ul>\n<li>Who was affected?</li>\n<li>Who are the possible suspects?</li>\n<li>Include relevant information about each suspect.</li>\n</ul>\n<p>3. The evidence</p>\n<ul>\n<li>Present the most important clues.</li>\n<li>Explain what each piece of evidence tells you.</li>\n<li>Identify which clues are relevant to your investigation.</li>\n</ul>\n<p>4. Your hypothesis</p>\n<ul>\n<li>Who do you think is responsible?</li>\n<li>Why do you suspect this person?</li>\n<li>Explain how the evidence supports your hypothesis.</li>\n</ul>\n<p>5. The conclusion</p>\n<ul>\n<li>Explain what you think really happened.</li>\n<li>Describe how the case could be resolved.</li>\n<li>Mention what is happening now.</li>\n</ul>\n<h6><strong>Presentation requirements</strong><br />Your Google Slides presentation must:</h6>\n<ul>\n<li>Be written mainly in English.</li>\n<li>Include clear titles and well-organised information.</li>\n<li>Use appropriate crime and investigation vocabulary.</li>\n<li>Include relevant images or visual resources.</li>\n<li>Present your ideas clearly and logically.</li>\n<li>Acknowledge the sources and authors of any materials you use.</li>\n</ul>\n<p><strong>Working as a team</strong><br />Every member of the team must contribute to the final product.</p>\n<p>You should share responsibilities, help one another and make sure everyone understands the investigation.</p>\n<p>You will also present your findings orally to the class. Each team member should take part in the presentation.</p>\n<h6>Before submitting your report...<br />Check that:</h6>\n<ul style=\"list-style-type: circle;\">\n<li> All the required sections are included.</li>\n<li> Your conclusions are supported by evidence.</li>\n<li> Your English is clear and understandable.</li>\n<li> Your presentation is organised and easy to follow.</li>\n<li> You have checked spelling and grammar.</li>\n<li> You have acknowledged your sources.</li>\n<li> Everyone in the team has contributed.</li>\n</ul>\n<p><em><strong>Your final challenge: convince the class that your team has solved the mystery!</strong></em></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxcgr32w-7us3fniwv</odePageId>
+      <odeBlockId>block-mxdon2tx-dqgcs07ky</odeBlockId>
+      <blockName>Suggested presentation structure</blockName>
+      <iconName>mi-transition_slide</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxcgr32w-7us3fniwv</odePageId>
+          <odeBlockId>block-mxdon2tx-dqgcs07ky</odeBlockId>
+          <odeIdeviceId>idevice-1796672875026-en3hnlqxu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>You can organise your Google Slides presentation like this:</p>
+<p>Slide 1 - Title and investigation team<br />Slide 2 - Description of the crime<br />Slide 3 - Possible suspects<br />Slide 4 - Evidence and clues<br />Slide 5 - Your hypothesis<br />Slide 6 - Final conclusion and resolution<br />Slide 7 - Sources and credits<br /></p>
+<p><em><strong>This is a suggested structure</strong></em>. You can adapt the number of slides and their design, as long as you include all the required information.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796672875026-en3hnlqxu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>You can organise your Google Slides presentation like this:</p>\n<p>Slide 1 - Title and investigation team<br />Slide 2 - Description of the crime<br />Slide 3 - Possible suspects<br />Slide 4 - Evidence and clues<br />Slide 5 - Your hypothesis<br />Slide 6 - Final conclusion and resolution<br />Slide 7 - Sources and credits<br /></p>\n<p><em><strong>This is a suggested structure</strong></em>. You can adapt the number of slides and their design, as long as you include all the required information.</p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxcgr9cz-0ay5zijm8</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>8. Assessment</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>8. Assessment</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>8. Assessment</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxdulkmy-wffe0d9rz</odePageId>
+  <odeParentPageId>page-mxcgr9cz-0ay5zijm8</odeParentPageId>
+  <pageName>1. What will be assessed?</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. What will be assessed?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxdulkmy-wffe0d9rz</odePageId>
+      <odeBlockId>block-mxdumv1u-snduii1av</odeBlockId>
+      <blockName>What will be assessed?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxdulkmy-wffe0d9rz</odePageId>
+          <odeBlockId>block-mxdumv1u-snduii1av</odeBlockId>
+          <odeIdeviceId>idevice-1796682942637-qyv8v60uk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>The project will be assessed throughout the different stages of the investigation, not only through the final presentation.</p>
+<p>The main aspects assessed will be:</p>
+<ul>
+<li>Content: accurate information about the crime, the suspects, the evidence and the final conclusion.</li>
+<li>Critical thinking: the ability to analyse clues, formulate hypotheses and support conclusions with evidence.</li>
+<li>English language: appropriate use of crime and investigation vocabulary, grammar and clear communication.</li>
+<li>Teamwork: participation, cooperation, responsibility and respect for other group members.</li>
+<li>Digital competence: responsible use of digital tools, organisation of information and respect for copyright.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796682942637-qyv8v60uk","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>The project will be assessed throughout the different stages of the investigation, not only through the final presentation.</p>\n<p>The main aspects assessed will be:</p>\n<ul>\n<li>Content: accurate information about the crime, the suspects, the evidence and the final conclusion.</li>\n<li>Critical thinking: the ability to analyse clues, formulate hypotheses and support conclusions with evidence.</li>\n<li>English language: appropriate use of crime and investigation vocabulary, grammar and clear communication.</li>\n<li>Teamwork: participation, cooperation, responsibility and respect for other group members.</li>\n<li>Digital competence: responsible use of digital tools, organisation of information and respect for copyright.</li>\n</ul>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxdulxq6-3106v4v6w</odePageId>
+  <odeParentPageId>page-mxcgr9cz-0ay5zijm8</odeParentPageId>
+  <pageName>2. Assessment instruments</pageName>
+  <odeNavStructureOrder>11</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Assessment instruments</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxdulxq6-3106v4v6w</odePageId>
+      <odeBlockId>block-mxduoa0f-xeu7xdxya</odeBlockId>
+      <blockName>Three different assessment instruments will be used during the project:</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxdulxq6-3106v4v6w</odePageId>
+          <odeBlockId>block-mxduoa0f-xeu7xdxya</odeBlockId>
+          <odeIdeviceId>idevice-1796683008686-e9xmvp8p1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h6>1. Assessment rubric</h6>
+<p>The teacher will use an analytic rubric to assess the final digital police report and the oral presentation. It will evaluate the content, the use of evidence, English language, organisation, oral communication and digital competence.</p>
+<h6>2. Observation checklist</h6>
+<p>During the investigation and the creation of the final product, the teacher will observe how students work individually and collaboratively. The checklist will focus on participation, responsibility, cooperation, decision-making and the responsible use of digital tools.</p>
+<h6>3. Self-assessment and peer-assessment questionnaire</h6>
+<p>At the end of the project, students will complete a questionnaire to reflect on their own learning and evaluate their group's work. They will identify what they have learned, their main difficulties and possible improvements for future projects.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796683008686-e9xmvp8p1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h6>1. Assessment rubric</h6>\n<p>The teacher will use an analytic rubric to assess the final digital police report and the oral presentation. It will evaluate the content, the use of evidence, English language, organisation, oral communication and digital competence.</p>\n<h6>2. Observation checklist</h6>\n<p>During the investigation and the creation of the final product, the teacher will observe how students work individually and collaboratively. The checklist will focus on participation, responsibility, cooperation, decision-making and the responsible use of digital tools.</p>\n<h6>3. Self-assessment and peer-assessment questionnaire</h6>\n<p>At the end of the project, students will complete a questionnaire to reflect on their own learning and evaluate their group's work. They will identify what they have learned, their main difficulties and possible improvements for future projects.</p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxdum7vw-dbfabf3k0</odePageId>
+  <odeParentPageId>page-mxcgr9cz-0ay5zijm8</odeParentPageId>
+  <pageName>3. When and how will assessment take place?</pageName>
+  <odeNavStructureOrder>12</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. When and how will assessment take place?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxdum7vw-dbfabf3k0</odePageId>
+      <odeBlockId>block-mxdupgtl-z8bvn3fef</odeBlockId>
+      <blockName>Assessment will take place at different moments throughout the project</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxdum7vw-dbfabf3k0</odePageId>
+          <odeBlockId>block-mxdupgtl-z8bvn3fef</odeBlockId>
+          <odeIdeviceId>idevice-1796683064168-032farkqy</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ul>
+<li>During the investigation (Sessions 2–5): the teacher will use the observation checklist to monitor participation, teamwork and the development of the investigation.</li>
+<li>During the final presentation (Session 6): the teacher will use the assessment rubric to evaluate the digital report and the oral presentation.</li>
+<li>At the end of the project: students will complete the self-assessment and peer-assessment questionnaire.</li>
+</ul>
+<p>Digital tools such as Google Slides, Google Forms and Google Sheets will help collect and organise assessment information.</p>
+<p>The teacher will consider different learning needs, levels of English and digital competence, attendance and possible technical difficulties. If a technical problem affects the presentation, students will be able to provide their work in an alternative format.</p>
+<p>The information collected from the three instruments will be compared to obtain a more complete picture of each student's progress.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796683064168-032farkqy","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li>During the investigation (Sessions 2–5): the teacher will use the observation checklist to monitor participation, teamwork and the development of the investigation.</li>\n<li>During the final presentation (Session 6): the teacher will use the assessment rubric to evaluate the digital report and the oral presentation.</li>\n<li>At the end of the project: students will complete the self-assessment and peer-assessment questionnaire.</li>\n</ul>\n<p>Digital tools such as Google Slides, Google Forms and Google Sheets will help collect and organise assessment information.</p>\n<p>The teacher will consider different learning needs, levels of English and digital competence, attendance and possible technical difficulties. If a technical problem affects the presentation, students will be able to provide their work in an alternative format.</p>\n<p>The information collected from the three instruments will be compared to obtain a more complete picture of each student's progress.</p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxdumn9l-8l7acyjpk</odePageId>
+  <odeParentPageId>page-mxcgr9cz-0ay5zijm8</odeParentPageId>
+  <pageName>4. Self-assessment and feedback</pageName>
+  <odeNavStructureOrder>13</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Self-assessment and feedback</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxdumn9l-8l7acyjpk</odePageId>
+      <odeBlockId>block-mxduqn9c-02arc9l8u</odeBlockId>
+      <blockName>At the end of the project, students will reflect on their learning and their contribution to the team.</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxdumn9l-8l7acyjpk</odePageId>
+          <odeBlockId>block-mxduqn9c-02arc9l8u</odeBlockId>
+          <odeIdeviceId>idevice-1796683119167-rdxzekddw</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>They will consider the following questions:</p>
+<ul>
+<li>What have I learned about crime and investigations?</li>
+<li>Have I improved my English vocabulary and communication skills?</li>
+<li>Did I participate actively in my group?</li>
+<li>What was the most difficult part of the project?</li>
+<li>What would I improve next time?</li>
+</ul>
+<p>The teacher will use this information, together with the assessment results, to provide feedback and identify areas for improvement in future activities.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796683119167-rdxzekddw","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>They will consider the following questions:</p>\n<ul>\n<li>What have I learned about crime and investigations?</li>\n<li>Have I improved my English vocabulary and communication skills?</li>\n<li>Did I participate actively in my group?</li>\n<li>What was the most difficult part of the project?</li>\n<li>What would I improve next time?</li>\n</ul>\n<p>The teacher will use this information, together with the assessment results, to provide feedback and identify areas for improvement in future activities.</p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxduvdjw-pljdnixnp</odePageId>
+  <odeParentPageId>page-mxcgr9cz-0ay5zijm8</odeParentPageId>
+  <pageName>5. Assessment materials</pageName>
+  <odeNavStructureOrder>14</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Assessment materials</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxduvdjw-pljdnixnp</odePageId>
+      <odeBlockId>block-mxduwj5y-gj3nl2bgt</odeBlockId>
+      <blockName>Assessment rubric</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxduvdjw-pljdnixnp</odePageId>
+          <odeBlockId>block-mxduwj5y-gj3nl2bgt</odeBlockId>
+          <odeIdeviceId>idevice-1796683393796-73hvwsjzy</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>The teacher will use this rubric to assess the final digital police report and the oral presentation.</p>
+<p>Each criterion will be assessed using four performance levels:</p>
+<p><strong>4 – Excellent</strong><br /><strong>3 – Good</strong><br /><strong>2 – Developing</strong><br /><strong>1 – Needs improvement</strong></p>
+<table border="1" style="width: 100%; height: 615px;">
+<tbody>
+<tr style="height: 57px;">
+<td style="width: 19.9772%; height: 57px;"><strong>Assessment criteria</strong><br /></td>
+<td style="width: 19.9772%; height: 57px;"><strong>4 – Excellent</strong></td>
+<td style="width: 19.9772%; height: 57px;"><strong>3 – Good</strong></td>
+<td style="width: 19.9772%; height: 57px;"><strong>2 – Developing</strong><br /></td>
+<td style="width: 19.9806%; height: 57px;"><strong>1 – Needs improvement</strong></td>
+</tr>
+<tr style="height: 105px;">
+<td style="width: 19.9772%; height: 105px;">Content</td>
+<td style="width: 19.9772%; height: 105px;">Includes all the required information accurately and in detail.<br /></td>
+<td style="width: 19.9772%; height: 105px;">Includes almost all the required information.<br /></td>
+<td style="width: 19.9772%; height: 105px;">Some important information is missing.<br /></td>
+<td style="width: 19.9806%; height: 105px;">Most of the required information is missing.<br /></td>
+</tr>
+<tr style="height: 105px;">
+<td style="width: 19.9772%; height: 105px;">Evidence and reasoning</td>
+<td style="width: 19.9772%; height: 105px;">Uses relevant evidence to explain and justify the conclusion clearly.<br /></td>
+<td style="width: 19.9772%; height: 105px;">Uses evidence to support the conclusion.<br /></td>
+<td style="width: 19.9772%; height: 105px;">Uses limited evidence or gives weak explanations.<br /></td>
+<td style="width: 19.9806%; height: 105px;">Does not use evidence to support the conclusion.<br /></td>
+</tr>
+<tr style="height: 105px;">
+<td style="width: 19.9772%; height: 105px;">English language</td>
+<td style="width: 19.9772%; height: 105px;">Uses appropriate vocabulary and grammar with very few mistakes.<br /></td>
+<td style="width: 19.9772%; height: 105px;">Uses appropriate vocabulary and grammar with some mistakes.<br /></td>
+<td style="width: 19.9772%; height: 105px;">Uses basic vocabulary and makes frequent mistakes.<br /></td>
+<td style="width: 19.9806%; height: 105px;">Has difficulty using the required vocabulary and structures.<br /></td>
+</tr>
+<tr style="height: 81px;">
+<td style="width: 19.9772%; height: 81px;">Organisation</td>
+<td style="width: 19.9772%; height: 81px;">Information is very clear, logical and well organised.<br /></td>
+<td style="width: 19.9772%; height: 81px;">Information is generally clear and organised.<br /></td>
+<td style="width: 19.9772%; height: 81px;">Some parts are difficult to follow.<br /></td>
+<td style="width: 19.9806%; height: 81px;">Information is unclear and poorly organised.<br /></td>
+</tr>
+<tr style="height: 129px;">
+<td style="width: 19.9772%; height: 129px;">Oral presentation</td>
+<td style="width: 19.9772%; height: 129px;">Speaks clearly, explains the investigation and participates confidently.<br /></td>
+<td style="width: 19.9772%; height: 129px;">Explains the main ideas clearly.<br /></td>
+<td style="width: 19.9772%; height: 129px;">Needs support to explain the investigation.<br /></td>
+<td style="width: 19.9806%; height: 129px;">Has difficulty communicating the main ideas.<br /></td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 19.9772%; height: 33px;">Digital Competence</td>
+<td style="width: 19.9772%; height: 33px;">Creates an attractive and effective presentation and credits all sources correctly.<br /></td>
+<td style="width: 19.9772%; height: 33px;">Uses digital tools appropriately and credits sources.<br /></td>
+<td style="width: 19.9772%; height: 33px;">Shows limited digital skills or incomplete source attribution.<br /></td>
+<td style="width: 19.9806%; height: 33px;">Needs considerable support to use digital tools and credit sources.<br /></td>
+</tr>
+</tbody>
+</table>
+<p><br />Total score: 6–24 points.</p>
+<p>The teacher will also provide qualitative feedback to highlight strengths and areas for improvement.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796683393796-73hvwsjzy","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>The teacher will use this rubric to assess the final digital police report and the oral presentation.</p>\n<p>Each criterion will be assessed using four performance levels:</p>\n<p><strong>4 – Excellent</strong><br /><strong>3 – Good</strong><br /><strong>2 – Developing</strong><br /><strong>1 – Needs improvement</strong></p>\n<table border=\"1\" style=\"width: 100%; height: 615px;\">\n<tbody>\n<tr style=\"height: 57px;\">\n<td style=\"width: 19.9772%; height: 57px;\"><strong>Assessment criteria</strong><br /></td>\n<td style=\"width: 19.9772%; height: 57px;\"><strong>4 – Excellent</strong></td>\n<td style=\"width: 19.9772%; height: 57px;\"><strong>3 – Good</strong></td>\n<td style=\"width: 19.9772%; height: 57px;\"><strong>2 – Developing</strong><br /></td>\n<td style=\"width: 19.9806%; height: 57px;\"><strong>1 – Needs improvement</strong></td>\n</tr>\n<tr style=\"height: 105px;\">\n<td style=\"width: 19.9772%; height: 105px;\">Content</td>\n<td style=\"width: 19.9772%; height: 105px;\">Includes all the required information accurately and in detail.<br /></td>\n<td style=\"width: 19.9772%; height: 105px;\">Includes almost all the required information.<br /></td>\n<td style=\"width: 19.9772%; height: 105px;\">Some important information is missing.<br /></td>\n<td style=\"width: 19.9806%; height: 105px;\">Most of the required information is missing.<br /></td>\n</tr>\n<tr style=\"height: 105px;\">\n<td style=\"width: 19.9772%; height: 105px;\">Evidence and reasoning</td>\n<td style=\"width: 19.9772%; height: 105px;\">Uses relevant evidence to explain and justify the conclusion clearly.<br /></td>\n<td style=\"width: 19.9772%; height: 105px;\">Uses evidence to support the conclusion.<br /></td>\n<td style=\"width: 19.9772%; height: 105px;\">Uses limited evidence or gives weak explanations.<br /></td>\n<td style=\"width: 19.9806%; height: 105px;\">Does not use evidence to support the conclusion.<br /></td>\n</tr>\n<tr style=\"height: 105px;\">\n<td style=\"width: 19.9772%; height: 105px;\">English language</td>\n<td style=\"width: 19.9772%; height: 105px;\">Uses appropriate vocabulary and grammar with very few mistakes.<br /></td>\n<td style=\"width: 19.9772%; height: 105px;\">Uses appropriate vocabulary and grammar with some mistakes.<br /></td>\n<td style=\"width: 19.9772%; height: 105px;\">Uses basic vocabulary and makes frequent mistakes.<br /></td>\n<td style=\"width: 19.9806%; height: 105px;\">Has difficulty using the required vocabulary and structures.<br /></td>\n</tr>\n<tr style=\"height: 81px;\">\n<td style=\"width: 19.9772%; height: 81px;\">Organisation</td>\n<td style=\"width: 19.9772%; height: 81px;\">Information is very clear, logical and well organised.<br /></td>\n<td style=\"width: 19.9772%; height: 81px;\">Information is generally clear and organised.<br /></td>\n<td style=\"width: 19.9772%; height: 81px;\">Some parts are difficult to follow.<br /></td>\n<td style=\"width: 19.9806%; height: 81px;\">Information is unclear and poorly organised.<br /></td>\n</tr>\n<tr style=\"height: 129px;\">\n<td style=\"width: 19.9772%; height: 129px;\">Oral presentation</td>\n<td style=\"width: 19.9772%; height: 129px;\">Speaks clearly, explains the investigation and participates confidently.<br /></td>\n<td style=\"width: 19.9772%; height: 129px;\">Explains the main ideas clearly.<br /></td>\n<td style=\"width: 19.9772%; height: 129px;\">Needs support to explain the investigation.<br /></td>\n<td style=\"width: 19.9806%; height: 129px;\">Has difficulty communicating the main ideas.<br /></td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 19.9772%; height: 33px;\">Digital Competence</td>\n<td style=\"width: 19.9772%; height: 33px;\">Creates an attractive and effective presentation and credits all sources correctly.<br /></td>\n<td style=\"width: 19.9772%; height: 33px;\">Uses digital tools appropriately and credits sources.<br /></td>\n<td style=\"width: 19.9772%; height: 33px;\">Shows limited digital skills or incomplete source attribution.<br /></td>\n<td style=\"width: 19.9806%; height: 33px;\">Needs considerable support to use digital tools and credit sources.<br /></td>\n</tr>\n</tbody>\n</table>\n<p><br />Total score: 6–24 points.</p>\n<p>The teacher will also provide qualitative feedback to highlight strengths and areas for improvement.</p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxduvdjw-pljdnixnp</odePageId>
+      <odeBlockId>block-mxdv5m46-jgzwxljku</odeBlockId>
+      <blockName>Observation checklist</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxduvdjw-pljdnixnp</odePageId>
+          <odeBlockId>block-mxdv5m46-jgzwxljku</odeBlockId>
+          <odeIdeviceId>idevice-1796683817523-18vuqazdt</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>The teacher will use this checklist during the investigation and the creation of the final report (Sessions 2–5) to monitor students' participation and teamwork.</p>
+<table border="1" style="width: 100%;">
+<tbody>
+<tr>
+<td style="width: 62.3175%;"><strong>Observation indicators</strong></td>
+<td style="width: 5.78884%; text-align: center;"><strong>Yes</strong></td>
+<td style="width: 12.2924%; text-align: center;"><strong>Sometimes</strong></td>
+<td style="width: 8.63787%; text-align: center;"><strong>Not yet</strong></td>
+<td style="width: 10.9635%; text-align: center;"><strong>Comments</strong></td>
+</tr>
+<tr>
+<td style="width: 62.3175%;">Participates in reading and analysing the evidence.<br /></td>
+<td style="width: 5.78884%;"><br /></td>
+<td style="width: 12.2924%;"><br /></td>
+<td style="width: 8.63787%;"><br /></td>
+<td style="width: 10.9635%;"><br /></td>
+</tr>
+<tr>
+<td style="width: 62.3175%;">Shares ideas and listens to other group members.<br /></td>
+<td style="width: 5.78884%;"><br /></td>
+<td style="width: 12.2924%;"><br /></td>
+<td style="width: 8.63787%;"><br /></td>
+<td style="width: 10.9635%;"><br /></td>
+</tr>
+<tr>
+<td style="width: 62.3175%;">Completes their assigned role and responsibilities.<br /></td>
+<td style="width: 5.78884%;"><br /></td>
+<td style="width: 12.2924%;"><br /></td>
+<td style="width: 8.63787%;"><br /></td>
+<td style="width: 10.9635%;"><br /></td>
+</tr>
+<tr>
+<td style="width: 62.3175%;">Helps formulate hypotheses and justify them with evidence.<br /></td>
+<td style="width: 5.78884%;"><br /></td>
+<td style="width: 12.2924%;"><br /></td>
+<td style="width: 8.63787%;"><br /></td>
+<td style="width: 10.9635%;"><br /></td>
+</tr>
+<tr>
+<td style="width: 62.3175%;">Collaborates in planning and writing the report.<br /></td>
+<td style="width: 5.78884%;"><br /></td>
+<td style="width: 12.2924%;"><br /></td>
+<td style="width: 8.63787%;"><br /></td>
+<td style="width: 10.9635%;"><br /></td>
+</tr>
+<tr>
+<td style="width: 62.3175%;">Contributes to creating and reviewing the presentation.<br /></td>
+<td style="width: 5.78884%;"><br /></td>
+<td style="width: 12.2924%;"><br /></td>
+<td style="width: 8.63787%;"><br /></td>
+<td style="width: 10.9635%;"><br /></td>
+</tr>
+<tr>
+<td style="width: 62.3175%;">Uses digital devices for the assigned tasks.<br /></td>
+<td style="width: 5.78884%;"><br /></td>
+<td style="width: 12.2924%;"><br /></td>
+<td style="width: 8.63787%;"><br /></td>
+<td style="width: 10.9635%;"><br /></td>
+</tr>
+<tr>
+<td style="width: 62.3175%;">Respects turns, agreements and different opinions.<br /></td>
+<td style="width: 5.78884%;"><br /></td>
+<td style="width: 12.2924%;"><br /></td>
+<td style="width: 8.63787%;"><br /></td>
+<td style="width: 10.9635%;"><br /></td>
+</tr>
+<tr>
+<td style="width: 62.3175%;">Asks for or offers help when necessary.<br /></td>
+<td style="width: 5.78884%;"><br /></td>
+<td style="width: 12.2924%;"><br /></td>
+<td style="width: 8.63787%;"><br /></td>
+<td style="width: 10.9635%;"></td>
+</tr>
+<tr>
+<td style="width: 62.3175%;">Respects privacy, copyright and responsible digital use.<br /></td>
+<td style="width: 5.78884%;"><br /></td>
+<td style="width: 12.2924%;"><br /></td>
+<td style="width: 8.63787%;"><br /></td>
+<td style="width: 10.9635%;"><br /></td>
+</tr>
+</tbody>
+</table>
+<p><strong>How will the information be used?</strong></p>
+<p>The teacher will record observations and add brief comments when necessary. This information will help identify students who need additional support, improve group organisation and encourage more balanced participation.</p>
+<p>The checklist will be used as a formative assessment tool, not simply as a grading instrument.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796683817523-18vuqazdt","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>The teacher will use this checklist during the investigation and the creation of the final report (Sessions 2–5) to monitor students' participation and teamwork.</p>\n<table border=\"1\" style=\"width: 100%;\">\n<tbody>\n<tr>\n<td style=\"width: 62.3175%;\"><strong>Observation indicators</strong></td>\n<td style=\"width: 5.78884%; text-align: center;\"><strong>Yes</strong></td>\n<td style=\"width: 12.2924%; text-align: center;\"><strong>Sometimes</strong></td>\n<td style=\"width: 8.63787%; text-align: center;\"><strong>Not yet</strong></td>\n<td style=\"width: 10.9635%; text-align: center;\"><strong>Comments</strong></td>\n</tr>\n<tr>\n<td style=\"width: 62.3175%;\">Participates in reading and analysing the evidence.<br /></td>\n<td style=\"width: 5.78884%;\"><br /></td>\n<td style=\"width: 12.2924%;\"><br /></td>\n<td style=\"width: 8.63787%;\"><br /></td>\n<td style=\"width: 10.9635%;\"><br /></td>\n</tr>\n<tr>\n<td style=\"width: 62.3175%;\">Shares ideas and listens to other group members.<br /></td>\n<td style=\"width: 5.78884%;\"><br /></td>\n<td style=\"width: 12.2924%;\"><br /></td>\n<td style=\"width: 8.63787%;\"><br /></td>\n<td style=\"width: 10.9635%;\"><br /></td>\n</tr>\n<tr>\n<td style=\"width: 62.3175%;\">Completes their assigned role and responsibilities.<br /></td>\n<td style=\"width: 5.78884%;\"><br /></td>\n<td style=\"width: 12.2924%;\"><br /></td>\n<td style=\"width: 8.63787%;\"><br /></td>\n<td style=\"width: 10.9635%;\"><br /></td>\n</tr>\n<tr>\n<td style=\"width: 62.3175%;\">Helps formulate hypotheses and justify them with evidence.<br /></td>\n<td style=\"width: 5.78884%;\"><br /></td>\n<td style=\"width: 12.2924%;\"><br /></td>\n<td style=\"width: 8.63787%;\"><br /></td>\n<td style=\"width: 10.9635%;\"><br /></td>\n</tr>\n<tr>\n<td style=\"width: 62.3175%;\">Collaborates in planning and writing the report.<br /></td>\n<td style=\"width: 5.78884%;\"><br /></td>\n<td style=\"width: 12.2924%;\"><br /></td>\n<td style=\"width: 8.63787%;\"><br /></td>\n<td style=\"width: 10.9635%;\"><br /></td>\n</tr>\n<tr>\n<td style=\"width: 62.3175%;\">Contributes to creating and reviewing the presentation.<br /></td>\n<td style=\"width: 5.78884%;\"><br /></td>\n<td style=\"width: 12.2924%;\"><br /></td>\n<td style=\"width: 8.63787%;\"><br /></td>\n<td style=\"width: 10.9635%;\"><br /></td>\n</tr>\n<tr>\n<td style=\"width: 62.3175%;\">Uses digital devices for the assigned tasks.<br /></td>\n<td style=\"width: 5.78884%;\"><br /></td>\n<td style=\"width: 12.2924%;\"><br /></td>\n<td style=\"width: 8.63787%;\"><br /></td>\n<td style=\"width: 10.9635%;\"><br /></td>\n</tr>\n<tr>\n<td style=\"width: 62.3175%;\">Respects turns, agreements and different opinions.<br /></td>\n<td style=\"width: 5.78884%;\"><br /></td>\n<td style=\"width: 12.2924%;\"><br /></td>\n<td style=\"width: 8.63787%;\"><br /></td>\n<td style=\"width: 10.9635%;\"><br /></td>\n</tr>\n<tr>\n<td style=\"width: 62.3175%;\">Asks for or offers help when necessary.<br /></td>\n<td style=\"width: 5.78884%;\"><br /></td>\n<td style=\"width: 12.2924%;\"><br /></td>\n<td style=\"width: 8.63787%;\"><br /></td>\n<td style=\"width: 10.9635%;\"></td>\n</tr>\n<tr>\n<td style=\"width: 62.3175%;\">Respects privacy, copyright and responsible digital use.<br /></td>\n<td style=\"width: 5.78884%;\"><br /></td>\n<td style=\"width: 12.2924%;\"><br /></td>\n<td style=\"width: 8.63787%;\"><br /></td>\n<td style=\"width: 10.9635%;\"><br /></td>\n</tr>\n</tbody>\n</table>\n<p><strong>How will the information be used?</strong></p>\n<p>The teacher will record observations and add brief comments when necessary. This information will help identify students who need additional support, improve group organisation and encourage more balanced participation.</p>\n<p>The checklist will be used as a formative assessment tool, not simply as a grading instrument.</p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxduvdjw-pljdnixnp</odePageId>
+      <odeBlockId>block-mxdvbr30-gp6h97fmd</odeBlockId>
+      <blockName>Self-assessment and peer-assessment questionnaire</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxduvdjw-pljdnixnp</odePageId>
+          <odeBlockId>block-mxdvbr30-gp6h97fmd</odeBlockId>
+          <odeIdeviceId>idevice-1796684103898-lpy8744kv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>At the end of the project, students will complete this questionnaire to reflect on their learning, their individual contribution and their group's performance.</p>
+<h6><strong>A. Self-assessment</strong></h6>
+<p>I participated actively in the project. : Always / Often / Sometimes / Not yet<br />I completed my assigned role and responsibilities. : Always / Often / Sometimes / Not yet<br />I used crime and investigation vocabulary in English. : Very well / Quite well / A little / I need help<br />I helped analyse the evidence and justify our hypothesis. : Very well / Quite well / A little / I need help<br />I used digital tools responsibly and safely. : Always / Often / Sometimes / Not yet<br />What was your most valuable contribution to the team?<br />What would you improve in your work next time?</p>
+<h6>B. Peer assessment and teamwork</h6>
+<p>We distributed tasks fairly. : Yes / Partly / No<br />We listened to everyone's ideas. : Yes / Partly / No<br />We solved disagreements by talking. : Yes / Partly / No<br />What did your team do well?<br />What could your team do differently next time?</p>
+<h6>C. Feedback about the project</h6>
+<p>Which activity helped you learn English the most?<br />What was your main difficulty? : English language / Teamwork and organisation / Digital tools / Other<br />What resource, explanation or support would have helped you?</p>
+<p><strong>How will the information be used?</strong></p>
+<p>Students will complete the questionnaire individually, preferably using Google Forms. The teacher will analyse the answers using Google Sheets to identify learning progress, common difficulties and possible improvements for future projects.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796684103898-lpy8744kv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>At the end of the project, students will complete this questionnaire to reflect on their learning, their individual contribution and their group's performance.</p>\n<h6><strong>A. Self-assessment</strong></h6>\n<p>I participated actively in the project. : Always / Often / Sometimes / Not yet<br />I completed my assigned role and responsibilities. : Always / Often / Sometimes / Not yet<br />I used crime and investigation vocabulary in English. : Very well / Quite well / A little / I need help<br />I helped analyse the evidence and justify our hypothesis. : Very well / Quite well / A little / I need help<br />I used digital tools responsibly and safely. : Always / Often / Sometimes / Not yet<br />What was your most valuable contribution to the team?<br />What would you improve in your work next time?</p>\n<h6>B. Peer assessment and teamwork</h6>\n<p>We distributed tasks fairly. : Yes / Partly / No<br />We listened to everyone's ideas. : Yes / Partly / No<br />We solved disagreements by talking. : Yes / Partly / No<br />What did your team do well?<br />What could your team do differently next time?</p>\n<h6>C. Feedback about the project</h6>\n<p>Which activity helped you learn English the most?<br />What was your main difficulty? : English language / Teamwork and organisation / Digital tools / Other<br />What resource, explanation or support would have helped you?</p>\n<p><strong>How will the information be used?</strong></p>\n<p>Students will complete the questionnaire individually, preferably using Google Forms. The teacher will analyse the answers using Google Sheets to identify learning progress, common difficulties and possible improvements for future projects.</p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxcgrero-7k9w1dtmx</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>9. Teacher&apos;s guide</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>9. Teacher&apos;s guide</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>9. Teacher&apos;s guide</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxcgrero-7k9w1dtmx</odePageId>
+      <odeBlockId>block-mxdvhb65-3r88xumd1</odeBlockId>
+      <blockName>Project Overview</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxcgrero-7k9w1dtmx</odePageId>
+          <odeBlockId>block-mxdvhb65-3r88xumd1</odeBlockId>
+          <odeIdeviceId>idevice-1796684363210-f7u9q0o8i</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><em>Crime Investigators: Solving the Mystery</em> is a project for 3rd-year Compulsory Secondary Education (3º ESO) in English.</p>
+<p>Students work in small groups to investigate a fictional crime. They analyse clues, examine possible suspects, develop hypotheses and present their conclusions in a digital police report.</p>
+<p>The project lasts approximately six lessons of 55 minutes, although the timing can be adapted to students' needs and classroom circumstances.</p>
+<p><strong>Main objectives:</strong></p>
+<ul>
+<li>Develop reading, writing, speaking and critical-thinking skills.</li>
+<li>Learn and use vocabulary related to crime and investigations.</li>
+<li>Describe events and explain hypotheses in English.</li>
+<li>Collaborate and make decisions as a team.</li>
+<li>Develop digital competence and use online resources responsibly.</li>
+</ul>
+<h6>Preparation and materials</h6>
+<p>Before starting the project, the teacher should prepare:</p>
+<ul>
+<li>The fictional crime scenario and the investigation dossier.</li>
+<li>Evidence and clues for students to analyse.</li>
+<li>A list of possible suspects and relevant information.</li>
+<li>The Padlet collection with learning resources.</li>
+<li>A model or template for the final digital police report.</li>
+<li>The assessment rubric, observation checklist and student questionnaire.</li>
+</ul>
+<p><strong>Digital resources:</strong></p>
+<ul>
+<li>Padlet: to provide learning materials and useful resources.</li>
+<li>Google Slides: to create the final digital report and presentation.</li>
+<li>Google Docs: to take notes and organise information, if necessary.</li>
+<li>Google Forms and Google Sheets: to collect and analyse self-assessment and peer-assessment responses.</li>
+</ul>
+<p>The teacher should check that the resources and links work before the project begins.</p>
+<h6>Classroom organisation</h6>
+<p>Students will work in groups of 3–4. The class has approximately 25 students, so the teacher should organise around seven groups.</p>
+<p>The school has a laptop trolley with approximately 15–20 devices. Students can share 2–3 laptops per group, depending on availability.</p>
+<p>Each group should distribute responsibilities, for example:</p>
+<ul>
+<li>Investigation coordinator: organises the group's work.</li>
+<li>Evidence analyst: examines clues and identifies relevant information.</li>
+<li>English writer: helps write and review the report.</li>
+<li>Digital designer and spokesperson: contributes to the presentation and explains the conclusions.</li>
+</ul>
+<p>Roles can be adapted or combined depending on group size. All students should contribute to the investigation and the final product.</p>
+<h6>Lesson-by-lesson implementation</h6>
+<table border="1" style="width: 100%; height: 417px;">
+<tbody>
+<tr style="height: 33px;">
+<td style="width: 17.4226%; height: 33px;"><strong>Lesson</strong></td>
+<td style="width: 82.6881%; height: 33px;"><strong>Main activities</strong></td>
+</tr>
+<tr style="height: 57px;">
+<td style="width: 17.4226%; height: 57px;">1. The Case</td>
+<td style="width: 82.6881%; height: 57px;">Introduce the fictional crime, explain the challenge and review key vocabulary. Form groups and distribute the investigation dossier.</td>
+</tr>
+<tr style="height: 57px;">
+<td style="width: 17.4226%; height: 57px;">2. The Evidence</td>
+<td style="width: 82.6881%; height: 57px;">Read and analyse the clues. Distinguish facts from assumptions and record relevant information.</td>
+</tr>
+<tr style="height: 57px;">
+<td style="width: 17.4226%; height: 57px;">3. Suspects and Hypotheses</td>
+<td style="width: 82.6881%; height: 57px;">Compare suspects, connect evidence and formulate hypotheses supported by reasons.</td>
+</tr>
+<tr style="height: 57px;">
+<td style="width: 17.4226%; height: 57px;">4. Write the Report</td>
+<td style="width: 82.6881%; height: 57px;">Organise the findings and write the police report in English. Review content and language.</td>
+</tr>
+<tr style="height: 57px;">
+<td style="width: 17.4226%; height: 57px;">5. Create the Presentation</td>
+<td style="width: 82.6881%; height: 57px;">Prepare the final digital report using Google Slides. Include relevant information, evidence and conclusions.<br /></td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 17.4226%; height: 33px;">6. Present and Reflect<br /></td>
+<td style="width: 82.6881%; height: 33px;">Present the investigation results, listen to other groups and complete the final self-assessment and peer-assessment questionnaire.</td>
+</tr>
+</tbody>
+</table>
+<p><br />The teacher will guide students throughout the process, monitor group work and provide support when necessary. The schedule can be extended if students need more time.</p>
+<h6>Inclusion, support and contingency plans</h6>
+<p>Students may have different levels of English proficiency and digital competence. The teacher should provide appropriate support without changing the main learning objectives.</p>
+<p>Possible measures include:</p>
+<ul>
+<li>Vocabulary lists, sentence starters and writing templates.</li>
+<li>Examples of hypotheses and short model texts.</li>
+<li>Clear instructions divided into manageable steps.</li>
+<li>Flexible group roles and peer support.</li>
+<li>Additional time when necessary.</li>
+</ul>
+<p>If technical problems occur, students can use printed copies of the dossier, paper notes and a printed report template. Groups can also share available devices or continue working offline until the problem is solved.</p>
+<p>The teacher should remind students to protect personal information, use reliable sources, respect copyright and credit any images or other materials included in their presentations.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796684363210-f7u9q0o8i","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><em>Crime Investigators: Solving the Mystery</em> is a project for 3rd-year Compulsory Secondary Education (3º ESO) in English.</p>\n<p>Students work in small groups to investigate a fictional crime. They analyse clues, examine possible suspects, develop hypotheses and present their conclusions in a digital police report.</p>\n<p>The project lasts approximately six lessons of 55 minutes, although the timing can be adapted to students' needs and classroom circumstances.</p>\n<p><strong>Main objectives:</strong></p>\n<ul>\n<li>Develop reading, writing, speaking and critical-thinking skills.</li>\n<li>Learn and use vocabulary related to crime and investigations.</li>\n<li>Describe events and explain hypotheses in English.</li>\n<li>Collaborate and make decisions as a team.</li>\n<li>Develop digital competence and use online resources responsibly.</li>\n</ul>\n<h6>Preparation and materials</h6>\n<p>Before starting the project, the teacher should prepare:</p>\n<ul>\n<li>The fictional crime scenario and the investigation dossier.</li>\n<li>Evidence and clues for students to analyse.</li>\n<li>A list of possible suspects and relevant information.</li>\n<li>The Padlet collection with learning resources.</li>\n<li>A model or template for the final digital police report.</li>\n<li>The assessment rubric, observation checklist and student questionnaire.</li>\n</ul>\n<p><strong>Digital resources:</strong></p>\n<ul>\n<li>Padlet: to provide learning materials and useful resources.</li>\n<li>Google Slides: to create the final digital report and presentation.</li>\n<li>Google Docs: to take notes and organise information, if necessary.</li>\n<li>Google Forms and Google Sheets: to collect and analyse self-assessment and peer-assessment responses.</li>\n</ul>\n<p>The teacher should check that the resources and links work before the project begins.</p>\n<h6>Classroom organisation</h6>\n<p>Students will work in groups of 3–4. The class has approximately 25 students, so the teacher should organise around seven groups.</p>\n<p>The school has a laptop trolley with approximately 15–20 devices. Students can share 2–3 laptops per group, depending on availability.</p>\n<p>Each group should distribute responsibilities, for example:</p>\n<ul>\n<li>Investigation coordinator: organises the group's work.</li>\n<li>Evidence analyst: examines clues and identifies relevant information.</li>\n<li>English writer: helps write and review the report.</li>\n<li>Digital designer and spokesperson: contributes to the presentation and explains the conclusions.</li>\n</ul>\n<p>Roles can be adapted or combined depending on group size. All students should contribute to the investigation and the final product.</p>\n<h6>Lesson-by-lesson implementation</h6>\n<table border=\"1\" style=\"width: 100%; height: 417px;\">\n<tbody>\n<tr style=\"height: 33px;\">\n<td style=\"width: 17.4226%; height: 33px;\"><strong>Lesson</strong></td>\n<td style=\"width: 82.6881%; height: 33px;\"><strong>Main activities</strong></td>\n</tr>\n<tr style=\"height: 57px;\">\n<td style=\"width: 17.4226%; height: 57px;\">1. The Case</td>\n<td style=\"width: 82.6881%; height: 57px;\">Introduce the fictional crime, explain the challenge and review key vocabulary. Form groups and distribute the investigation dossier.</td>\n</tr>\n<tr style=\"height: 57px;\">\n<td style=\"width: 17.4226%; height: 57px;\">2. The Evidence</td>\n<td style=\"width: 82.6881%; height: 57px;\">Read and analyse the clues. Distinguish facts from assumptions and record relevant information.</td>\n</tr>\n<tr style=\"height: 57px;\">\n<td style=\"width: 17.4226%; height: 57px;\">3. Suspects and Hypotheses</td>\n<td style=\"width: 82.6881%; height: 57px;\">Compare suspects, connect evidence and formulate hypotheses supported by reasons.</td>\n</tr>\n<tr style=\"height: 57px;\">\n<td style=\"width: 17.4226%; height: 57px;\">4. Write the Report</td>\n<td style=\"width: 82.6881%; height: 57px;\">Organise the findings and write the police report in English. Review content and language.</td>\n</tr>\n<tr style=\"height: 57px;\">\n<td style=\"width: 17.4226%; height: 57px;\">5. Create the Presentation</td>\n<td style=\"width: 82.6881%; height: 57px;\">Prepare the final digital report using Google Slides. Include relevant information, evidence and conclusions.<br /></td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 17.4226%; height: 33px;\">6. Present and Reflect<br /></td>\n<td style=\"width: 82.6881%; height: 33px;\">Present the investigation results, listen to other groups and complete the final self-assessment and peer-assessment questionnaire.</td>\n</tr>\n</tbody>\n</table>\n<p><br />The teacher will guide students throughout the process, monitor group work and provide support when necessary. The schedule can be extended if students need more time.</p>\n<h6>Inclusion, support and contingency plans</h6>\n<p>Students may have different levels of English proficiency and digital competence. The teacher should provide appropriate support without changing the main learning objectives.</p>\n<p>Possible measures include:</p>\n<ul>\n<li>Vocabulary lists, sentence starters and writing templates.</li>\n<li>Examples of hypotheses and short model texts.</li>\n<li>Clear instructions divided into manageable steps.</li>\n<li>Flexible group roles and peer support.</li>\n<li>Additional time when necessary.</li>\n</ul>\n<p>If technical problems occur, students can use printed copies of the dossier, paper notes and a printed report template. Groups can also share available devices or continue working offline until the problem is solved.</p>\n<p>The teacher should remind students to protect personal information, use reliable sources, respect copyright and credit any images or other materials included in their presentations.</p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxcgrihi-j7hn5eb2u</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>10. Credits</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>10. Credits</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>10. Credits</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxcgrihi-j7hn5eb2u</odePageId>
+      <odeBlockId>block-mxdvr650-bzm7wcl2q</odeBlockId>
+      <blockName>Credits</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxcgrihi-j7hn5eb2u</odePageId>
+          <odeBlockId>block-mxdvr650-bzm7wcl2q</odeBlockId>
+          <odeIdeviceId>idevice-1796684823250-1cckesrng</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Project title</strong>: <em>Crime Investigators: Solving the Mystery</em></p>
+<p><strong>Author</strong>: Álvaro Sánchez Rey</p>
+<p><strong>Subject</strong>: English</p>
+<p><strong>Educational leve</strong>l: 3rd-year Compulsory Secondary Education (3º ESO)</p>
+<p><strong>Educational context</strong>: Secondary Education – Andalusia, Spain.</p>
+<p>This educational resource has been designed as part of a digital learning project to develop students' English language skills, critical thinking, teamwork and digital competence.</p>
+<p><strong>Digital tools used:</strong></p>
+<ul>
+<li>eXeLearning: design and development of the educational resource.</li>
+<li>Padlet: organisation and sharing of learning resources.</li>
+<li>Google Slides: creation of the final digital police report.</li>
+<li>Google Docs: collaborative writing and organisation of information.</li>
+<li>Google Forms and Google Sheets: assessment and feedback.</li>
+</ul>
+<p>All external resources, images and materials used in the final version should be properly acknowledged, respecting their corresponding licences and copyright.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796684823250-1cckesrng","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Project title</strong>: <em>Crime Investigators: Solving the Mystery</em></p>\n<p><strong>Author</strong>: Álvaro Sánchez Rey</p>\n<p><strong>Subject</strong>: English</p>\n<p><strong>Educational leve</strong>l: 3rd-year Compulsory Secondary Education (3º ESO)</p>\n<p><strong>Educational context</strong>: Secondary Education – Andalusia, Spain.</p>\n<p>This educational resource has been designed as part of a digital learning project to develop students' English language skills, critical thinking, teamwork and digital competence.</p>\n<p><strong>Digital tools used:</strong></p>\n<ul>\n<li>eXeLearning: design and development of the educational resource.</li>\n<li>Padlet: organisation and sharing of learning resources.</li>\n<li>Google Slides: creation of the final digital police report.</li>\n<li>Google Docs: collaborative writing and organisation of information.</li>\n<li>Google Forms and Google Sheets: assessment and feedback.</li>\n</ul>\n<p>All external resources, images and materials used in the final version should be properly acknowledged, respecting their corresponding licences and copyright.</p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
